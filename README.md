@@ -1,13 +1,16 @@
 # Hi, I'm Muhammad Shahmeer
 
-Computer Engineering student, currently working through data structures, computer networks and information security.
+Computer Engineering student and software programmer. I write programs in C++ and Java, design MySQL databases, and build and secure networks in Cisco Packet Tracer.
 
-### What I work with
+### Skills
 
-- **Programming:** C++, Java
-- **Databases:** MySQL
-- **Networking:** Cisco Packet Tracer, VLANs, subnetting, SSH and access lists
-- **Security labs:** Linux (Ubuntu)
+| Area | What I work with |
+|---|---|
+| **Software programming** | C++, Java, object-oriented programming, data structures, file handling |
+| **Database management** | MySQL, table design, keys and constraints, joins, subqueries |
+| **Computer networking** | Cisco Packet Tracer, subnetting, VLANs, router configuration |
+| **Network security** | SSH, access lists, port security |
+| **Operating systems** | Linux (Ubuntu), macOS |
 
 ### Projects
 
